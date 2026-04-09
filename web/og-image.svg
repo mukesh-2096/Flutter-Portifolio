@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Alex.dev portfolio preview">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2F6FEB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="980" cy="120" r="160" fill="#2F6FEB" fill-opacity="0.18"/>
+  <circle cx="1080" cy="420" r="220" fill="#06B6D4" fill-opacity="0.12"/>
+  <rect x="96" y="96" width="1008" height="438" rx="36" fill="#0B1220" fill-opacity="0.72" stroke="#334155" stroke-opacity="0.55"/>
+  <rect x="136" y="140" width="112" height="112" rx="30" fill="url(#accent)"/>
+  <path d="M171 223l22-70h18l22 70h-14l-5-16h-24l-5 16h-14zm23-27h16l-8-25-8 25z" fill="#fff"/>
+  <text x="136" y="320" fill="#E2E8F0" font-size="64" font-family="Inter, Arial, sans-serif" font-weight="700">Alex.dev</text>
+  <text x="136" y="376" fill="#CBD5E1" font-size="30" font-family="Inter, Arial, sans-serif">Flutter Portfolio • Riverpod • GoRouter • Web</text>
+  <text x="136" y="440" fill="#94A3B8" font-size="24" font-family="Inter, Arial, sans-serif">Responsive, animated, and performance-focused.</text>
+</svg>
